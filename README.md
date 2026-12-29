@@ -1,6 +1,6 @@
 # Same-Site Allele Explorer
 
-**Live:** https://patrickiben.github.io/alphagenome-allele-demo/
+**[Open the explorer](https://patrickiben.github.io/alphagenome-allele-demo/)** · [Study guide (PDF)](education/STUDY_GUIDE.pdf) · [Reading companion (PDF)](education/COMPANION.pdf)
 
 A single self-contained HTML page preserving the earlier audit:
 
@@ -12,7 +12,9 @@ A single self-contained HTML page preserving the earlier audit:
 
 **Project status, 29 October 2026.** The earlier manuscript received desk decisions for journal fit and is no longer under journal consideration. The current rework, *Auditing preprocessing-sensitive allele rankings in predicted chromatin contact maps*, was submitted to **BMC Bioinformatics** on 29 October 2026 and is in technical check. Its toolkit audits contact-map anchoring and diagram rankings; this explorer retains the earlier background-profile comparison.
 
-**Current rework:** [Latest manuscript](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/research/manuscript.pdf) · [Code and data](https://github.com/patrickiben/contact-map-anchor-audit) · [Live demo](https://patrickiben.github.io/contact-map-anchor-audit/) · [Study guide](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/education/STUDY_GUIDE.pdf) · [Complete companion](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/education/COMPANION.pdf).
+**Follow-up study on contact maps** · [Watch the tutorial](https://youtu.be/FLhaqN04uEo) · [Explore the example](https://patrickiben.github.io/patrickiben/studies/contact/) · [Read the transcript](https://patrickiben.github.io/patrickiben/studies/contact/transcript.html)
+
+[Latest manuscript](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/research/manuscript.pdf) · [Code and data](https://github.com/patrickiben/contact-map-anchor-audit) · [Live demo](https://patrickiben.github.io/contact-map-anchor-audit/) · [Study guide](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/education/STUDY_GUIDE.pdf) · [Complete companion](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/education/COMPANION.pdf).
 
 Reproducibility package (code, cached predictions, results): https://doi.org/10.5281/zenodo.23537469. Pre-specified plan for the seven-gene replication: https://doi.org/10.5281/zenodo.23524782.
 
@@ -23,7 +25,7 @@ The page covers the paper's four-gene cohort. At each of 120 ClinVar-selected co
 - **What the replications found (not embedded in the page).** The paper adds two pre-specified replications: 384 held-out positions of the four genes' full ClinVar P/LP pool, and 1,713 positions in seven further genes. In the seven genes, 10 of 66 comparisons stayed significant under a consequence-matched null. Ranking AVI Euclidean distances from the background centroid placed the ClinVar allele first at 94 of 246 missense positions (38.2%). Separately, the consequence-matched, mutation-aware mean-statistic test was significant (q = 0.0013): the observed mean selected-minus-largest-other distance was -0.0128, compared with a simulated matched-null mean of -0.0829. That is enrichment relative to the specified null despite a negative average margin; the descriptive first-rank fraction is not the statistic tested by that q-value. At 63 other intronic positions, 13 of 21 scorers had significant mean-statistic comparisons. See the [earlier companion's replication account](education/COMPANION.md#p24-a-replicated-missense-mean-signal-is-small-and-heterogeneous) and the [rework's interpretation guide](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/education/GUIDE.md#interpret-the-earlier-avi-result-precisely).
 - **Not clinical evidence.** This is not a pathogenicity predictor.
 
-**Terms of use.** The per-site distances embedded in the page are Output Derivatives of AlphaGenome Atlas outputs. By using this information, you agree to the [AlphaGenome Output Terms of Use](http://deepmind.google.com/science/alphagenome/output-terms). A copy of the terms is included (`AlphaGenome-Output-Terms-of-Use.pdf`), and the modifications made to the outputs are listed in [`LEGALLY_BINDING_TERMS_OF_USE.txt`](LEGALLY_BINDING_TERMS_OF_USE.txt). The use restrictions include no commercial use and no training of machine-learning models outside the terms. No raw Atlas predictions are redistributed. The page's original code is licensed under MIT; this does not alter the separate output restrictions above.
+**Terms of use.** The per-site distances embedded in the page are Output Derivatives of AlphaGenome Atlas outputs. By using this information, you agree to the [AlphaGenome Output Terms of Use](https://deepmind.google.com/science/alphagenome/output-terms). A [copy of the terms (PDF)](AlphaGenome-Output-Terms-of-Use.pdf) is included, and the modifications made to the outputs are listed in [`LEGALLY_BINDING_TERMS_OF_USE.txt`](LEGALLY_BINDING_TERMS_OF_USE.txt). The use restrictions include no commercial use and no training of machine-learning models outside the terms. No raw Atlas predictions are redistributed. The page's original code is licensed under MIT; this does not alter the separate output restrictions above.
 
 No build step, no tracking. Open `index.html` in any modern browser (it loads the IBM Plex fonts from Google Fonts).
 
