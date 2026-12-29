@@ -2,21 +2,29 @@
 
 **[Open the explorer](https://patrickiben.github.io/alphagenome-allele-demo/)** · [Study guide (PDF)](education/STUDY_GUIDE.pdf) · [Reading companion (PDF)](education/COMPANION.pdf)
 
-A single self-contained HTML page preserving the earlier audit:
+**Does a DNA change recorded in ClinVar stand out from the other two possible changes at the same site?** This explorer compares 22 AlphaGenome scores at 120 sites in four genes. Try the **Missense alleles only** preset. Under the uniform chance model, none of the 66 comparisons in that subset survived correction for multiple testing.
 
-> Iben P. *What do within-site comparisons of AlphaGenome Atlas predictions measure? An audit at ClinVar sites in 11 genes.* Earlier preprint, 2026. Preprint v3: https://doi.org/10.5281/zenodo.23546548.
+The explorer illustrates a statistical comparison. It cannot determine whether a variant causes disease.
+
+## The original four-gene example
+
+> Iben P. *What do within-site comparisons of AlphaGenome Atlas predictions measure? An audit at ClinVar sites in 11 genes.* Earlier preprint, 2026. [Preprint v3](https://doi.org/10.5281/zenodo.23546548).
 
 [Earlier audit preprint](https://doi.org/10.5281/zenodo.23543154) ·
 [Earlier audit code and data](https://doi.org/10.5281/zenodo.23537469) ·
 [Manuscript → code → demo map](https://github.com/patrickiben/patrickiben/blob/main/RESEARCH_MAP.md).
 
-**Project status, 29 October 2026.** The earlier manuscript received desk decisions for journal fit and is no longer under journal consideration. The current rework, *Auditing preprocessing-sensitive allele rankings in predicted chromatin contact maps*, was submitted to **BMC Bioinformatics** on 29 October 2026 and is in technical check. Its toolkit audits contact-map anchoring and diagram rankings; this explorer retains the earlier background-profile comparison.
+## From the earlier audit to contact maps
+
+The earlier manuscript received desk decisions for journal fit and is no longer under journal consideration. Its explorer preserves the original background-profile comparison. The follow-up study asks how the choice of origin affects rankings in predicted contact maps. Patrick Iben resubmitted the revised manuscript to **BMC Bioinformatics** on 5 November 2026.
 
 **Follow-up study on contact maps** · [Watch the tutorial](https://youtu.be/FLhaqN04uEo) · [Explore the example](https://patrickiben.github.io/patrickiben/studies/contact/) · [Read the transcript](https://patrickiben.github.io/patrickiben/studies/contact/transcript.html)
 
 [Latest manuscript](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/research/manuscript.pdf) · [Code and data](https://github.com/patrickiben/contact-map-anchor-audit) · [Live demo](https://patrickiben.github.io/contact-map-anchor-audit/) · [Study guide](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/education/STUDY_GUIDE.pdf) · [Complete companion](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/education/COMPANION.pdf).
 
 Reproducibility package (code, cached predictions, results): https://doi.org/10.5281/zenodo.23537469. Pre-specified plan for the seven-gene replication: https://doi.org/10.5281/zenodo.23524782.
+
+## What the explorer covers
 
 The page covers the paper's four-gene cohort. At each of 120 ClinVar-selected coding sites in DNM1, PCCA, PCCB and MMUT, it asks whether the ClinVar substitution sits farther from a background profile than the other two possible substitutions, for each of 22 AlphaGenome Atlas scorers and three distance geometries. You can filter by gene, by the ClinVar allele's consequence and by flagged site, and choose the null model (uniform, or transition-weighted). The permutation test and the Benjamini–Hochberg correction then rerun in your browser.
 
